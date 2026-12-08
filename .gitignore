@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+mi_cazuela_absmod_results/
